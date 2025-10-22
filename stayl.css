@@ -1,0 +1,295 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+li{
+    list-style: none;    
+}
+a{
+    text-decoration: none;
+}
+
+.logos{
+    display: flex;
+    justify-content: space-between;
+}
+.title{
+    padding: 30px 0;
+    text-align: center;
+}
+.title h3{
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+/* --------------------------------section------------------------------- */
+.container{
+    width: 85%;
+    margin: 0 auto;
+}
+.header{
+    background-color: #F5F7FA;
+}
+.navbar{
+    padding: 30px 0;
+    display: flex;
+    justify-content: space-between;
+
+}
+.logo h3{
+    float: right;
+    font-size: 25px;
+}
+
+.navbar ul li{
+    display: inline-block;
+    padding: 0px 15px;
+}
+.navbar ul li a{
+    color: #18191F;
+}
+.logo{
+    display: flex;
+
+}
+.logo h3{
+    float: right;
+    margin-left: 5px;
+    font-size: 25px;
+}
+.login a{
+    color: #4CAF4F;
+    margin-right: 10px;
+}
+.login button{
+    background-color: #4CAF4F;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 0;
+}
+.Frame1{
+    padding-top: 30px ;
+}
+.Frame1 h1>span{
+    color: #4CAF4F;
+}
+.Frame1 p{
+    margin: 20px 0;
+    font-size: 14px;
+}
+.Frame1 button{
+    background-color: #4CAF4F;
+    color: white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 3px;
+}
+/* --------------clients-------- */
+.comunity{
+    text-align: center;
+    padding: 30px 0;
+}
+
+.comunity h3{
+    padding-bottom:15px;
+    font-size: 25px; 
+}
+.frame4{
+    display: flex;
+    justify-content: space-between;
+}
+.card img{
+    margin: 15px 0;
+    
+}
+.card h3{
+    margin: 10px 0;
+    
+}
+.card{
+    margin: 0px 30px;
+    text-align: center;
+    box-shadow:0 1px 2px #b6b6b7
+;
+}
+.card p {
+   margin: 10px 0;
+   text-align: center;
+}
+.unlock{
+    padding: 30px ;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+.frame6{
+    padding-top: 50px;
+}
+.frame6 h2{
+    font-size: 30px;
+    color:#4D4D4D;
+}
+.frame6 p{
+    margin: 20px 0;
+}
+.frame6 button{
+    background-color: #4CAF4F;
+    color: white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 3px;
+}
+/* ------------achievemients--------- */
+#achievemients{
+    background-color: #F5F7FA;
+}
+.achievemients{
+    padding: 30px 0;
+    display: flex;
+    justify-content: space-between;
+}
+.section-haeding h2{
+    font-size: 30px;
+    color: #4D4D4D;
+    margin: 10px 0;
+
+}
+.section-haeding span{
+    color: #4CAF4F;
+}
+.section-haeding{
+    
+   
+    
+}
+.row{
+    display: flex;
+    
+}
+.details{
+    padding: 0 10px;
+}
+
+.counts{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 45px;
+}
+#customers{
+    background-color: #F5F7FA;
+}
+.customers{
+    padding: 30px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+.frame11 h5{
+    font-size: 17px;
+    color: #4CAF4F;
+    
+}
+.frame11 p{
+    font-size: 17px ;
+    color: #717171;
+    padding: 15px 0;
+}
+.frame14{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.frame10{
+    display: flex;
+    justify-content: space-between;
+    width: 440px;
+}
+.frame13 a{
+    color: #4CAF4F;
+}
+.comunty{
+    color:#F5F7FA ;
+   
+}
+.comunty h2{
+    color: #4D4D4D;
+    text-align: center;
+    
+}
+.comunty p{
+    color: #18191F;
+    text-align: center;
+}
+.frame15{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px  ;
+}
+.cont{
+    width: 270px;
+    background-color: #F5F7FA;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    border-radius: 10px;
+    box-shadow: 0px 0px 4px rgb(80,79,79);
+    top: -60px;
+    left: 40px;
+}
+.cont a{
+    color: #4CAF4F;
+    
+}
+.frame16{
+    padding: 30px 0;
+    text-align: center;
+}
+.frame16 h3{
+    font-size: 45px;
+    text-align: center;
+}
+.frame16 button{
+    margin-top: 20px;
+    background-color: #4CAF4F;
+    color: white;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 5px;
+}
+#big4{
+    background-color: #18191F;
+}
+.info{
+    
+
+}
+#big{
+    background-color: #18191F;
+}
+.big4{
+    padding: 30px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+    color: white;
+}
+.big3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    color: white;
+}
+.links a{
+    padding: 8px 0;
+}
